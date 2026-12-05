@@ -1,0 +1,21 @@
+# generated model images (hundreds of MB; rebuild with src/golden/check.py)
+build/
+*.bin
+*.pkl
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# simulation
+src/sim/sim_build/
+src/sim/results.xml
+*.vcd
+*.fst
+
+# litex / toolchain outputs
+src/fpga/kc705/build/
+*.bit
+*.fasm
+*.frames

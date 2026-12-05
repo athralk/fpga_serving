@@ -1,0 +1,13 @@
+# golden model / packer
+numpy>=1.24
+torch>=2.1
+transformers>=4.45
+safetensors
+huggingface_hub
+# RTL simulation
+cocotb>=1.8
+# board (LiteX); on the NUC also install openXC7 (yosys + nextpnr-xilinx + prjxray db)
+litex
+litedram
+liteeth
+litex-boards
